@@ -9,7 +9,9 @@
 [![Platforms: macOS | Linux | Windows](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)](#install)
 [![OpenTelemetry](https://img.shields.io/badge/telemetry-OpenTelemetry%20%2B%20Langfuse-425cc7?logo=opentelemetry)](#telemetry)
 
-CLI for **System One decision models**: [TypeSafe](https://docs.typesafe.ai) Jev,
+Use **System One decision models** from the command line without writing REST requests for each provider.
+
+`jev` supports [TypeSafe](https://docs.typesafe.ai) Jev,
 Cloudflare Clef, local Ollama, OpenAI Decisions, Celeris, and the OpenRouter
 decision gateway. It also adapts OpenAI chat models through token log-probabilities
 and Celeris generative models through structured JSON. It sends a piece of *state*
